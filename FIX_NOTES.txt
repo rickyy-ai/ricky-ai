@@ -1,0 +1,20 @@
+Rickyy Voice Assistant - stability fix
+
+Main fix:
+- Removed overlapping permission dialogs on first launch.
+- Microphone permission is requested first.
+- Notification permission is requested next.
+- Contacts/Camera/Bluetooth permissions are requested only after that.
+- Foreground voice service is not started while MainActivity is already using its SpeechRecognizer.
+- App-open mode uses MainActivity recognizer.
+- Background mode uses VoiceForegroundService recognizer.
+- Existing Calculator, Timer, Stopwatch, Notes, Memory, Reminder, Phone commands and AI code are preserved.
+
+Install steps:
+1. Open this project in Android Studio.
+2. Allow Gradle Sync to finish.
+3. Build > Clean Project.
+4. Build > Rebuild Project.
+5. Uninstall the old Rickyy AI app from the phone.
+6. Install and allow permissions one by one.
+7. Keep phone and backend server on the same Wi-Fi because AiApiClient currently uses http://10.224.33.85:3000/.

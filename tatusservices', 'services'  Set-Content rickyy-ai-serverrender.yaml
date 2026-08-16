@@ -1,0 +1,11 @@
+warning: in the working copy of 'rickyy-ai-server/render.yaml', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/rickyy-ai-server/render.yaml b/rickyy-ai-server/render.yaml[m
+[1mindex cddcfc8..0c121fa 100644[m
+[1m--- a/rickyy-ai-server/render.yaml[m
+[1m+++ b/rickyy-ai-server/render.yaml[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-services:[m
+[32m+[m[32mgit statusservices:[m
+   - type: web[m
+     name: rickyy-ai-server[m
+     runtime: node[m

@@ -1,0 +1,3 @@
+﻿rickyy-ai-server/.env
+*.env
+!.env.example
